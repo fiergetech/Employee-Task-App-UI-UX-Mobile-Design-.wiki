@@ -36,11 +36,11 @@ This Mobile App is an interface used by technician of the Water Company and gate
    - [Tenant](Mobile-Application-Petugas/Home-Page/Tenant)
    - [Device](Mobile-Application-Petugas/Home-Page/Device)
    - [Manajemen Gateway](Mobile-Application-Petugas/Home-Page/Manajemen-Gateway)
-   - [Tickets](Mobile-Application-Petugas/Home Page/Tickets)
+   - [Tickets](Mobile-Application-Petugas/Home-page/Tickets)
 - [Profil Page](Mobile-Application-Petugas/Profil-Page)
    - [Edit Profil](Mobile-Application-Petugas/Profil-Page/Edit-Profil)
 - [Penugasan](Mobile-Application-Petugas/Penugasan)
-   - [Semua Data](Mobile-Application-Petugas/Home-Page/Semua Data)
+   - [Semua Data](Mobile-Application-Petugas/Home-Page/Semua-Data)
    - [Perbaikan](Mobile-Application-Petugas/Home-Page/Perbaikan)
    - [Pemasangan](Mobile-Application-Petugas/Home-Page/Pemasangan)
 # Success Metrics
