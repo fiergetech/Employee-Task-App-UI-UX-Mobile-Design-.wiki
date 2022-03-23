@@ -42,7 +42,7 @@ This Mobile App is an interface used by technician of the Water Company and gate
 - [Penugasan](https://github.com/fiergetech/Employee-Task-App-UI-UX-Mobile-Design-/wiki/Penugasan-All)
    - [Semua Data](https://github.com/fiergetech/Employee-Task-App-UI-UX-Mobile-Design-/wiki/Penugasan-Semua-Data)
    - [Perbaikan](https://github.com/fiergetech/Employee-Task-App-UI-UX-Mobile-Design-/wiki/Penugasan-Perbaikan)
-   - [Pemasangan](Mobile-Application-Petugas/Home-Page/Pemasangan)
+   - [Pemasangan](https://github.com/fiergetech/Employee-Task-App-UI-UX-Mobile-Design-/wiki/Penugasan-Pemasangan)
 # Success Metrics
 # Open Issues
 # Q&A
