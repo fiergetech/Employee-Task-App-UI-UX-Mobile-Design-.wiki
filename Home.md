@@ -1,12 +1,12 @@
-Welcome to the Employee-Task-App-UI-UX-Mobile-Design- wiki!
+Welcome to the Employee Task App Project Information
 
 [[_TOC_]]
 
 | Ownership info | |
 | --- | --- |
 | **Author** | @hindro|
-| **Frontend Android** | @aka.madya |
-| **Backend API** | @muhammad7495 |
+| **Frontend Android** | @hindro |
+| **Backend API** | @hindro |
 | **Designer** | N/A|
 
 # Overview
