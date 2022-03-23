@@ -32,7 +32,7 @@ This Mobile App is an interface used by technician of the Water Company and gate
 [sample case 2] Toni is a Water Meter technician, he got a report for installing new water meter device for customer. So, he open petugas app and access "device" button, and see a new task for installing new water meter.
 # Features
 - [Authentication](Mobile-Application-Petugas/Authentication)
-- [Home Page](Mobile-Application-Petugas/Home Page)
+- [Home Page](https://github.com/fiergetech/Employee-Task-App-UI-UX-Mobile-Design-/wiki/Home-Page)
    - [Tenant](Mobile-Application-Petugas/Home Page/Tenant)
    - [Device](Mobile-Application-Petugas/Home Page/Device)
    - [Manajemen Gateway](Mobile-Application-Petugas/Home Page/Manajemen Gateway)
