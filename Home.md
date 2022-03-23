@@ -34,7 +34,7 @@ This Mobile App is an interface used by technician of the Water Company and gate
 - [Authentication](Mobile-Application-Petugas/Authentication)
 - [Home Page](https://github.com/fiergetech/Employee-Task-App-UI-UX-Mobile-Design-/wiki/Home-Page)
    - [Tenant](Mobile-Application-Petugas/Home-Page/Tenant)
-   - [Device](Mobile-Application-Petugas/Home-Page/Device)
+   - [Device](https://github.com/fiergetech/Employee-Task-App-UI-UX-Mobile-Design-/wiki/Device-List)
    - [Manajemen Gateway](Mobile-Application-Petugas/Home-Page/Manajemen-Gateway)
    - [Tickets](Mobile-Application-Petugas/Home-page/Tickets)
 - [Profil Page](Mobile-Application-Petugas/Profil-Page)
