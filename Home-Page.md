@@ -2,7 +2,8 @@
 
 
 # User Interface Design
-![image](uploads/e2689c6ee9bcf0627c4827f752c1e207/image.png)
+
+![petugas-home](https://user-images.githubusercontent.com/72726406/159610088-9d6af180-406c-436f-9517-42ef67ac32af.png)
 
 # Components
 ## Greetings
