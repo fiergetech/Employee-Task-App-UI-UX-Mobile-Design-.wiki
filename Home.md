@@ -5,9 +5,9 @@ Welcome to the Employee Task App Project Information
 | Ownership info | |
 | --- | --- |
 | **Author** | @hindro|
-| **Frontend Android** | @hindro |
-| **Backend API** | @hindro |
-| **Designer** | N/A|
+| **Frontend Android** |  |
+| **Backend API** |  |
+| **Designer** | @hindro |
 
 # Overview
 This Mobile App is an interface used by technician of the Water Company and gateway technician from Gamatechno to support our end-to-end solutions to connect and collect customer complaint water meter, gateways, and devices.
