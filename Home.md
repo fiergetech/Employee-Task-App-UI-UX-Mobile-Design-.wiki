@@ -41,7 +41,7 @@ This Mobile App is an interface used by technician of the Water Company and gate
    - [Edit Profil](Mobile-Application-Petugas/Profil-Page/Edit-Profil)
 - [Penugasan](https://github.com/fiergetech/Employee-Task-App-UI-UX-Mobile-Design-/wiki/Penugasan-All)
    - [Semua Data](Mobile-Application-Petugas/Home-Page/Semua-Data)
-   - [Perbaikan](Mobile-Application-Petugas/Home-Page/Perbaikan)
+   - [Perbaikan](https://github.com/fiergetech/Employee-Task-App-UI-UX-Mobile-Design-/wiki/Penugasan-Perbaikan)
    - [Pemasangan](Mobile-Application-Petugas/Home-Page/Pemasangan)
 # Success Metrics
 # Open Issues
