@@ -11,7 +11,8 @@ Welcome to the Employee-Task-App-UI-UX-Mobile-Design- wiki!
 
 # Overview
 This Mobile App is an interface used by technician of the Water Company and gateway technician from Gamatechno to support our end-to-end solutions to connect and collect customer complaint water meter, gateways, and devices.
-![image](uploads/7ffdd22eeeb0e42a892ad1b6f649084b/image.png)
+
+![petugas preview](https://user-images.githubusercontent.com/72726406/159609654-e158c9a5-0f50-410d-8ca7-97aaa1e0ead3.png)
 
 # Objectives
 1. Water meter technician with the services from Organizations/Water Company that using our platform.
